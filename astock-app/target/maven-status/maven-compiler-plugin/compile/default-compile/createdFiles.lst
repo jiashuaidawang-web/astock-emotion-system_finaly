@@ -1,0 +1,16 @@
+com\astock\app\config\VirtualThreadConfig.class
+com\astock\app\orchestration\EngineBatchOrchestrationService.class
+com\astock\app\orchestration\EngineBatchRunLogMapper$EngineBatchStepRecord.class
+com\astock\app\AstockApplication.class
+com\astock\app\orchestration\EngineBatchRunLogMapper$EngineBatchRunRecord.class
+com\astock\app\controller\EngineRunController$EngineRunRequest.class
+com\astock\app\orchestration\EngineBatchRunRequest.class
+com\astock\app\controller\PageFieldLineageController.class
+com\astock\app\controller\EngineRunController.class
+com\astock\app\controller\DataQualityController.class
+com\astock\app\orchestration\EngineBatchOrchestrationService$EngineStep.class
+com\astock\app\controller\EngineBatchRunController.class
+com\astock\app\orchestration\EngineBatchStepResult.class
+com\astock\app\orchestration\EngineBatchOrchestrationService$EngineCommonResult.class
+com\astock\app\orchestration\EngineBatchRunLogMapper.class
+com\astock\app\orchestration\EngineBatchRunResult.class

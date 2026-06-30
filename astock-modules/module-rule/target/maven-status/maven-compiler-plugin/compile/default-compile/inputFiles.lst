@@ -1,0 +1,14 @@
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\api\vo\RuleVersionManagePageVO.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\application\aggregator\RuleVersionManageAggregator.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\application\query\RuleVersionManagePageQuery.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\application\service\impl\RuleVersionQueryServiceImpl.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\application\service\RuleVersionQueryService.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\controller\RuleVersionManageController.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\domain\repository\RuleVersionPageRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\domain\repository\RuleVersionSnapshotRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\converter\RuleVersionConverter.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\converter\RuleVersionFieldMappingRegistry.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\mysql\RuleVersionClickHouseRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\mysql\RuleVersionMysqlMapper.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\query\RuleVersionMultiTableRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-rule\src\main\java\com\astock\module\rule\infrastructure\query\RuleVersionPageSql.java

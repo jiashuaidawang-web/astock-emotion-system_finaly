@@ -1,0 +1,14 @@
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\api\vo\MarketDashboardVO.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\application\aggregator\MarketDashboardAggregator.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\application\query\MarketDashboardQuery.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\application\service\impl\MarketDashboardQueryServiceImpl.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\application\service\MarketDashboardQueryService.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\controller\MarketDashboardController.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\domain\repository\MarketDashboardPageRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\domain\repository\MarketDashboardSnapshotRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\clickhouse\MarketDashboardClickHouseRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\clickhouse\MarketDashboardClickHouseSql.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\converter\MarketDashboardConverter.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\converter\MarketDashboardFieldMappingRegistry.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\query\MarketDashboardMultiTableRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-market\src\main\java\com\astock\module\market\infrastructure\query\MarketDashboardPageSql.java

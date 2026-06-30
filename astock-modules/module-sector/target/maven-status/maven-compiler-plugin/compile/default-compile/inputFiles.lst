@@ -1,0 +1,14 @@
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\api\vo\SectorStrengthPageVO.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\application\aggregator\SectorStrengthAggregator.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\application\query\SectorStrengthPageQuery.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\application\service\impl\SectorStrengthQueryServiceImpl.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\application\service\SectorStrengthQueryService.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\controller\SectorStrengthController.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\domain\repository\SectorStrengthPageRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\domain\repository\SectorStrengthSnapshotRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\clickhouse\SectorStrengthClickHouseRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\clickhouse\SectorStrengthClickHouseSql.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\converter\SectorStrengthConverter.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\converter\SectorStrengthFieldMappingRegistry.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\query\SectorStrengthMultiTableRepository.java
+F:\IdeaWorkSpace\Myself\astock-emotion-system_finaly\astock-modules\module-sector\src\main\java\com\astock\module\sector\infrastructure\query\SectorStrengthPageSql.java
