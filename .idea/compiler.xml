@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="module-leader" />
+        <module name="module-sample" />
+        <module name="module-sector" />
+        <module name="module-review" />
+        <module name="module-market" />
+        <module name="module-similarity" />
+        <module name="module-agent-audit" />
+        <module name="module-backtest" />
+        <module name="module-mainline" />
+        <module name="astock-api" />
+        <module name="astock-infrastructure" />
+        <module name="module-risk" />
+        <module name="module-rule" />
+        <module name="astock-common" />
+        <module name="module-emotion" />
+        <module name="module-pattern" />
+        <module name="astock-app" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
